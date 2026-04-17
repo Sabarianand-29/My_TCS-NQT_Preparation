@@ -1,3 +1,5 @@
+package Curious_Freak_Problems;
+
 // https://www.geeksforgeeks.org/problems/minimize-the-sum-of-product1525/1?page=1&category=Greedy&sortBy=submissionsS
 import java.util.*;
 class Solution {
