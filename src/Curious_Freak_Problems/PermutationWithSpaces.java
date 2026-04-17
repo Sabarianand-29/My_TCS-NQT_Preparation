@@ -1,6 +1,6 @@
 package Curious_Freak_Problems;
 
-import java.util.*
+import java.util.*;
 
 // https://www.geeksforgeeks.org/problems/permutation-with-spaces3627/1;
 
