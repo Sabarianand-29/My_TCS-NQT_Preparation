@@ -4,7 +4,7 @@ import java.util.*;
 
 public class Max_Subset {
 	static Map<String, Integer> dp = new HashMap<>();
-	static int solve(int[] arr, int index, int curr, int max) {
+	static int solve_dp(int[] arr, int index, int curr, int max) {
 		if(curr>max) {
 			return 0;
 		}
@@ -17,9 +17,9 @@ public class Max_Subset {
 			return dp.get(index+""+curr);
 		}
 		
-		int include = solve(arr, index+1, curr+arr[index], max);
+		int include = solve_dp(arr, index+1, curr+arr[index], max);
 		
-		int exclude = solve(arr, index+1, curr, max);
+		int exclude = solve_dp(arr, index+1, curr, max);
 		
 		int res = Math.max(include, exclude);
 		
@@ -28,7 +28,7 @@ public class Max_Subset {
 		return res;
 	}
 	
-	static int solve_dp(int[] arr, int index, int curr, int max) {
+	static int solve(int[] arr, int index, int curr, int max) {
 		if(curr>=max) {
 			return 0;
 		}
@@ -37,9 +37,9 @@ public class Max_Subset {
 			return curr;
 		}
 		
-		int include = solve_dp(arr, index+1, curr+arr[index], max);
+		int include = solve(arr, index+1, curr+arr[index], max);
 		
-		int exclude = solve_dp(arr, index+1, curr, max);
+		int exclude = solve(arr, index+1, curr, max);
 		
 		return Math.max(include, exclude);
 	}
